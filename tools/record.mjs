@@ -6,7 +6,7 @@ const { chromium } = require(process.env.HOME + '/.dev-browser/node_modules/play
 
 const BASE = 'http://127.0.0.1:8799';
 const OUT = process.env.OUT || 'tools/raw';
-const pages = ['corridor', 'resume', 'request', 'seroconnect', 'vision'];
+const pages = ['corridor', 'request', 'seroconnect', 'vision'];
 const wait = ms => new Promise(r => setTimeout(r, ms));
 
 const browser = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--use-gl=angle', '--enable-unsafe-swiftshader'] });
