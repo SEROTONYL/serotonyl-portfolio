@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta name="color-scheme" content="light"><title>Vladislav Yavorsky, Junior Game Designer</title><style>:root { color-scheme: light; --ink: #251f1f; --sub: #554d4d; --link: #773349; --serif: 'Times New Roman', Tinos, 'Liberation Serif', Times, serif; --sans: Arial, Arimo, 'Liberation Sans', sans-serif }
+* { box-sizing: border-box }
+body { margin: 0; background: #fff; color: var(--ink); font: 1.19rem/1.49 var(--serif) }
+main { width: min(100% - 3rem, 42rem); margin: clamp(2.5rem, 6vw, 5rem) auto 4rem }
+h1, h2, h3, p { margin: 0; font-weight: normal }
+h1 { font: normal clamp(2.15rem, 4vw, 2.85rem)/1.07 var(--serif); letter-spacing: -.025em }
+.role { font: 1.02rem/1.43 var(--sans); margin-top: .5rem }
+a { color: var(--link); text-underline-offset: .17em; text-decoration-thickness: 1px }
+a:hover { text-decoration-thickness: 2px }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px }
+.utility, .contact, nav { display: flex; flex-wrap: wrap; align-items: baseline }
+.utility { justify-content: space-between; gap: 0 1.2rem; margin-top: .2rem; font-size: 1rem; color: var(--sub) }
+.contact { gap: 0 1em }
+nav { gap: 0 1.2em; font: .9rem/1.4 var(--sans) }
+.utility a { display: inline-flex; min-height: 44px; align-items: center }
+section { margin-top: 2.3rem }
+section:first-of-type { margin-top: 1.7rem }
+h2 { font: normal 1.75rem/1.2 var(--serif); letter-spacing: -.015em; margin-bottom: .95rem }
+article + article { margin-top: 1.45rem }
+h3, .school { font: 1.03rem/1.4 var(--sans); margin: 0 0 .24rem; text-wrap: pretty }
+.context { font: italic 1.05rem/1.35 var(--serif); color: var(--sub); margin-bottom: .36rem }
+.short { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: .85rem }
+p + p:not(.role,.context) { margin-top: .42rem }
+@media (max-width: 37rem) {
+  main { width: calc(100% - 2.5rem); margin-top: 1.8rem }
+  body { font-size: 1.125rem }
+  h2 { font-size: 1.55rem }
+  .utility { display: block; margin-top: .25rem }
+  .contact { line-height: 1.25 }
+  nav { gap: 1.45em }
+  nav a { min-height: 44px }
+  section:first-of-type { margin-top: 1.15rem }
+  h3 a { display: inline-flex; align-items: center; min-height: 44px; margin-block: -.35rem }
+}
+@page { size: A4; margin: 15mm 20mm }
+@media print {
+  main { width: auto; margin: 0 }
+  body { color: #251f1f; font-size: 12.5pt; line-height: 1.22 }
+  nav { display: none }
+  h1 { font-size: 30pt }
+  h2 { font-size: 18pt; margin-bottom: 4pt }
+  h2, h3, .context, .school { break-after: avoid }
+  article { break-inside: avoid }
+  section, section:first-of-type { margin-top: 12pt }
+  article + article { margin-top: 8pt }
+  h3, .role, .school, .context, .contact { font-size: 12pt }
+  .contact a, .utility a, h3 a { display: inline; min-height: 0 }
+  .context { margin-bottom: 2pt }
+}
+</style></head>
+<body><main><header><h1>Vladislav Yavorsky</h1>
+<p class="role"><strong>Junior Game Designer</strong>: Systems, Balance &amp; Gameplay</p>
+<div class="utility"><p class="contact"><span>Moscow, Russia</span> <a href="mailto:serotonylwork@gmail.com">serotonylwork@gmail.com</a></p>
+<nav aria-label="Document options"><a href="../ru/index.html" hreflang="ru" lang="ru">Русский</a> <a href="resume.pdf" download="Vladislav_Yavorsky_Game_Designer_EN.pdf">Download PDF</a></nav></div></header>
+<section><h2>University game design projects</h2>
+<article><h3><strong>Combat balance for three factions</strong></h3><p class="context">Excel model built with AI assistance · November–December 2026</p>
+<p>Defined combat rules for 15 units across five roles. After feedback, chose a back-line support role that reduces enemy damage instead of attacking. Assault units and shooters resist suppression better than heavies and hunters.</p>
+<p>Tested the value of support at equal cost. Against the Empire, the Conclave won with its Oracle and lost when a shooter replaced it. Both Conclave squads cost 960 resources. The workbook models mixed squads separately from its 225 one-on-one matchups.</p>
+</article>
+<article><h3><strong>Guest in Other People’s Dreams</strong></h3><p class="context">Design document for a third-person roguelite · 2026</p>
+<p>Changed the reward for finishing a stage early. Beating the boss before the sleeper starts to wake grants a choice of one extra item from three. A slower clear still earns the boss item. The first early clear adds a new item to the pool for future runs.</p>
+</article>
+<article><div class="short"><h3><strong>Crafting and resource progression</strong></h3><p class="context">Crafting specification · December 2026</p></div>
+<p>Mapped 30 recipes across ten materials. A basic torch gives access to quartz without requiring any quartz to craft. The player can then spend the quartz on a longer-lasting lantern or a tool for finding north.</p>
+</article>
+<article><div class="short"><h3><strong>Enemy spawning in Unity</strong></h3><p class="context">Unity, C# · October 2026</p></div>
+<p>Set up a timed enemy spawner using a prefab. Limited spawn positions to the room and raised the spawn point so enemies stood on the floor. Documented the result in Play mode.</p>
+</article>
+</section>
+<section><h2>Community experience &amp; writing</h2>
+<article><h3><strong>ShadowCraft</strong>: volunteer player support and Discord administrator</h3>
+<p class="context">Minecraft server community · 2023–2024</p>
+<p>Reviewed replies from three support agents and updated inherited guides when agents repeated the same mistakes. Moved the guides into the team’s Discord bot so agents could consult them while answering players.</p>
+</article>
+<article><h3><strong>Megabonk</strong>: <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3645671616">Steam guide</a></h3>
+<p>Explained three ways to unlock the Cactus item, including why dodging can still trigger thorns damage.</p>
+</article>
+</section>
+<section><h2>Education</h2><p class="school"><strong>Moscow Synergy University</strong></p><p>Information Systems and Technologies, year 3.<br>Specialization: computer game development, augmented reality and virtual reality.</p></section></main></body></html>

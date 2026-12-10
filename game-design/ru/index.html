@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta name="color-scheme" content="light"><title>Владислав Яворский, Младший геймдизайнер</title><style>:root { color-scheme: light; --ink: #251f1f; --sub: #554d4d; --link: #773349; --serif: 'Times New Roman', Tinos, 'Liberation Serif', Times, serif; --sans: Arial, Arimo, 'Liberation Sans', sans-serif }
+* { box-sizing: border-box }
+body { margin: 0; background: #fff; color: var(--ink); font: 1.19rem/1.49 var(--serif) }
+main { width: min(100% - 3rem, 42rem); margin: clamp(2.5rem, 6vw, 5rem) auto 4rem }
+h1, h2, h3, p { margin: 0; font-weight: normal }
+h1 { font: normal clamp(2.15rem, 4vw, 2.85rem)/1.07 var(--serif); letter-spacing: -.025em }
+.role { font: 1.02rem/1.43 var(--sans); margin-top: .5rem }
+a { color: var(--link); text-underline-offset: .17em; text-decoration-thickness: 1px }
+a:hover { text-decoration-thickness: 2px }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px }
+.utility, .contact, nav { display: flex; flex-wrap: wrap; align-items: baseline }
+.utility { justify-content: space-between; gap: 0 1.2rem; margin-top: .2rem; font-size: 1rem; color: var(--sub) }
+.contact { gap: 0 1em }
+nav { gap: 0 1.2em; font: .9rem/1.4 var(--sans) }
+.utility a { display: inline-flex; min-height: 44px; align-items: center }
+section { margin-top: 2.3rem }
+section:first-of-type { margin-top: 1.7rem }
+h2 { font: normal 1.75rem/1.2 var(--serif); letter-spacing: -.015em; margin-bottom: .95rem }
+article + article { margin-top: 1.45rem }
+h3, .school { font: 1.03rem/1.4 var(--sans); margin: 0 0 .24rem; text-wrap: pretty }
+.context { font: italic 1.05rem/1.35 var(--serif); color: var(--sub); margin-bottom: .36rem }
+.short { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: .85rem }
+p + p:not(.role,.context) { margin-top: .42rem }
+@media (max-width: 37rem) {
+  main { width: calc(100% - 2.5rem); margin-top: 1.8rem }
+  body { font-size: 1.125rem }
+  h2 { font-size: 1.55rem }
+  .utility { display: block; margin-top: .25rem }
+  .contact { line-height: 1.25 }
+  nav { gap: 1.45em }
+  nav a { min-height: 44px }
+  section:first-of-type { margin-top: 1.15rem }
+  h3 a { display: inline-flex; align-items: center; min-height: 44px; margin-block: -.35rem }
+}
+@page { size: A4; margin: 15mm 20mm }
+@media print {
+  main { width: auto; margin: 0 }
+  body { color: #251f1f; font-size: 12.5pt; line-height: 1.22 }
+  nav { display: none }
+  h1 { font-size: 30pt }
+  h2 { font-size: 18pt; margin-bottom: 4pt }
+  h2, h3, .context, .school { break-after: avoid }
+  article { break-inside: avoid }
+  section, section:first-of-type { margin-top: 12pt }
+  article + article { margin-top: 8pt }
+  h3, .role, .school, .context, .contact { font-size: 12pt }
+  .contact a, .utility a, h3 a { display: inline; min-height: 0 }
+  .context { margin-bottom: 2pt }
+}
+</style></head>
+<body><main><header><h1>Владислав Яворский</h1>
+<p class="role"><strong>Младший геймдизайнер</strong>: игровые системы, баланс и механики</p>
+<div class="utility"><p class="contact"><span>Москва, Россия</span> <a href="mailto:serotonylwork@gmail.com">serotonylwork@gmail.com</a></p>
+<nav aria-label="Версии резюме"><a href="../en/index.html" hreflang="en" lang="en">English</a> <a href="resume.pdf" download="Vladislav_Yavorsky_Game_Designer_RU.pdf">Скачать PDF</a></nav></div></header>
+<section><h2>Учебные проекты по геймдизайну</h2>
+<article><h3><strong>Боевой баланс трёх фракций</strong></h3><p class="context">Excel, модель собрана с помощью ИИ · ноябрь–декабрь 2026</p>
+<p>Задал правила боя для 15 юнитов пяти ролей. После обратной связи выбрал для поддержки место в тылу: вместо прямой атаки она снижает урон противника. Штурмовики и стрелки сопротивляются подавлению лучше тяжёлых бойцов и охотников.</p>
+<p>При одинаковых затратах Оракул изменил исход боя: с ним Конклав победил Империю, а с равноценным стрелком проиграл. Оба состава стоили по 960 ресурсов. Смешанные отряды проверяются в симуляции, отдельно от матрицы дуэлей 15 × 15.</p>
+</article>
+<article><h3><strong>Гость чужих снов</strong></h3><p class="context">Дизайн-документ рогалайта от третьего лица · 2026</p>
+<p>Изменил награду за быстрый выход из сна. Если победить босса до того, как спящий начнёт просыпаться, игрок выбирает ещё один предмет из трёх. При поздней победе награда босса сохраняется. Первый быстрый выход добавляет новый предмет в пул следующих забегов.</p>
+</article>
+<article><div class="short"><h3><strong>Крафт и доступ к ресурсам</strong></h3><p class="context">Спецификация крафта · декабрь 2026</p></div>
+<p>В схеме крафта 10 материалов и 30 рецептов. Для первого спуска за кварцем хватает факела, который собирается без кварца. После спуска игрок решает, на что потратить кварц: на фонарь, который горит дольше, или на визир, по которому можно найти север.</p>
+</article>
+<article><div class="short"><h3><strong>Появление врагов в Unity</strong></h3><p class="context">Unity, C# · октябрь 2026</p></div>
+<p>Настроил появление врагов из префаба по таймеру. Подогнал границы под размер комнаты, а высоту появления под размер врага, чтобы он появлялся над полом. Результат показал в отчёте на кадре из режима Play.</p>
+</article>
+</section>
+<section><h2>Работа с игроками и публикации</h2>
+<article><h3><strong>ShadowCraft</strong>: поддержка игроков и администрирование Discord</h3>
+<p class="context">Сообщество серверов Minecraft · Волонтёрство · 2023–2024</p>
+<p>Проверял ответы трёх агентов поддержки. По повторяющимся ошибкам дополнял инструкции, оставшиеся от предыдущего администратора. Перенёс их в командного Discord-бота, чтобы агенты могли сверяться с ними во время ответа.</p>
+</article>
+<article><h3><strong>Megabonk</strong>: <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3645671616">гайд в Steam</a></h3>
+<p>Разобрал на английском три способа открыть предмет Cactus, в том числе сборку, в которой шипы наносят ответный урон даже при уклонении.</p>
+</article>
+</section>
+<section><h2>Образование</h2><p class="school"><strong>Университет &quot;Синергия&quot;, Москва</strong></p><p>Информационные системы и технологии, третий курс.<br>Профиль: разработка компьютерных игр, дополненной и виртуальной реальности.</p></section></main></body></html>
